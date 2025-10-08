@@ -26,3 +26,12 @@ Este proyecto utiliza una base de datos MySQL llamada `marketplace`. El script d
 
 ```bash
 mysql -u root -p < ruta/al/archivo/schema.sql
+```
+
+## Links de Interes / Herramientas utilizadas:
+
+### MERMAID
+https://www.mermaidchart.com/app/projects/5aedd69a-4986-4523-95a8-e3f5066d01ba/diagrams/8b2966d2-0c0b-4161-a50c-78bd65cfb651/version/v0.1/edit
+
+### CLICKUP
+https://app.clickup.com/90151739314/v/b/2kyqcqxj-115
